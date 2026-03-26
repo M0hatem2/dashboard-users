@@ -1,0 +1,44 @@
+.topbar {
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    gap: 0.8rem;
+    justify-content: flex-start;
+    min-height: 3.5rem;
+    padding: 0 1.25rem;
+}
+
+.topbar__title {
+    color: #0f172a;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.topbar__menu-btn {
+    background: #0f172a;
+    border: 0;
+    border-radius: 0.4rem;
+    color: #ffffff;
+    cursor: pointer;
+    display: none;
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.65rem;
+}
+
+.topbar__menu-btn:focus-visible {
+    outline: 2px solid #0ea5e9;
+    outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+    .topbar {
+        padding: 0 0.9rem;
+    }
+
+    .topbar__menu-btn {
+        display: inline-flex;
+    }
+}

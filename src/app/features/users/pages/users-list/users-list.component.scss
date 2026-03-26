@@ -1,0 +1,23 @@
+.users-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.users-list__header h2 {
+    color: #0f172a;
+    margin: 0;
+}
+
+.users-list__header p {
+    color: #64748b;
+    margin: 0.25rem 0 0;
+}
+
+.users-list__state {
+    color: #334155;
+    margin: 0;
+}
+
+.users-list__state--error {
+    color: #b91c1c;
+}

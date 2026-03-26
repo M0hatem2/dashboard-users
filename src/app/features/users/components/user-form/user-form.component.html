@@ -1,0 +1,182 @@
+<form [formGroup]="form" class="space-y-4 pb-2" (ngSubmit)="onSubmit()" novalidate>
+    <p class="text-xs text-slate-500">Fields marked with * are required.</p>
+
+    <section class="rounded-xl border border-slate-200 p-3">
+        <h4 class="mb-3 text-sm font-semibold text-slate-700">Basic Information</h4>
+        <div class="grid gap-3 md:grid-cols-2">
+            <label class="grid gap-1 text-sm text-slate-700">
+                Name *
+                <input type="text" formControlName="name" [attr.aria-invalid]="isControlInvalid('name')"
+                    [class.border-rose-400]="isControlInvalid('name')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('name')) {
+                <span class="text-xs text-rose-600">{{ getControlError('name') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                Username *
+                <input type="text" formControlName="username" [attr.aria-invalid]="isControlInvalid('username')"
+                    [class.border-rose-400]="isControlInvalid('username')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('username')) {
+                <span class="text-xs text-rose-600">{{ getControlError('username') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                Email *
+                <input type="email" formControlName="email" [attr.aria-invalid]="isControlInvalid('email')"
+                    [class.border-rose-400]="isControlInvalid('email')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('email')) {
+                <span class="text-xs text-rose-600">{{ getControlError('email') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                Phone *
+                <input type="text" formControlName="phone" [attr.aria-invalid]="isControlInvalid('phone')"
+                    [class.border-rose-400]="isControlInvalid('phone')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('phone')) {
+                <span class="text-xs text-rose-600">{{ getControlError('phone') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700 md:col-span-2">
+                Website *
+                <input type="text" formControlName="website" [attr.aria-invalid]="isControlInvalid('website')"
+                    [class.border-rose-400]="isControlInvalid('website')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('website')) {
+                <span class="text-xs text-rose-600">{{ getControlError('website') }}</span>
+                }
+            </label>
+        </div>
+    </section>
+
+    <section class="rounded-xl border border-slate-200 p-3">
+        <h4 class="mb-3 text-sm font-semibold text-slate-700">Address</h4>
+        <div class="grid gap-3 md:grid-cols-2">
+            <label class="grid gap-1 text-sm text-slate-700">
+                Street *
+                <input type="text" formControlName="street" [attr.aria-invalid]="isControlInvalid('street')"
+                    [class.border-rose-400]="isControlInvalid('street')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('street')) {
+                <span class="text-xs text-rose-600">{{ getControlError('street') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                Suite *
+                <input type="text" formControlName="suite" [attr.aria-invalid]="isControlInvalid('suite')"
+                    [class.border-rose-400]="isControlInvalid('suite')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('suite')) {
+                <span class="text-xs text-rose-600">{{ getControlError('suite') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                City *
+                <input type="text" formControlName="city" [attr.aria-invalid]="isControlInvalid('city')"
+                    [class.border-rose-400]="isControlInvalid('city')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('city')) {
+                <span class="text-xs text-rose-600">{{ getControlError('city') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                Zipcode *
+                <input type="text" formControlName="zipcode" [attr.aria-invalid]="isControlInvalid('zipcode')"
+                    [class.border-rose-400]="isControlInvalid('zipcode')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('zipcode')) {
+                <span class="text-xs text-rose-600">{{ getControlError('zipcode') }}</span>
+                }
+            </label>
+        </div>
+    </section>
+
+    <section class="rounded-xl border border-slate-200 p-3">
+        <h4 class="mb-3 text-sm font-semibold text-slate-700">Geo</h4>
+        <div class="grid gap-3 md:grid-cols-2">
+            <label class="grid gap-1 text-sm text-slate-700">
+                Latitude *
+                <input type="text" formControlName="lat" [attr.aria-invalid]="isControlInvalid('lat')"
+                    [class.border-rose-400]="isControlInvalid('lat')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('lat')) {
+                <span class="text-xs text-rose-600">{{ getControlError('lat') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700">
+                Longitude *
+                <input type="text" formControlName="lng" [attr.aria-invalid]="isControlInvalid('lng')"
+                    [class.border-rose-400]="isControlInvalid('lng')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('lng')) {
+                <span class="text-xs text-rose-600">{{ getControlError('lng') }}</span>
+                }
+            </label>
+        </div>
+    </section>
+
+    <section class="rounded-xl border border-slate-200 p-3">
+        <h4 class="mb-3 text-sm font-semibold text-slate-700">Company</h4>
+        <div class="grid gap-3 md:grid-cols-2">
+            <label class="grid gap-1 text-sm text-slate-700 md:col-span-2">
+                Company Name *
+                <input type="text" formControlName="companyName" [attr.aria-invalid]="isControlInvalid('companyName')"
+                    [class.border-rose-400]="isControlInvalid('companyName')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('companyName')) {
+                <span class="text-xs text-rose-600">{{ getControlError('companyName') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700 md:col-span-2">
+                Catch Phrase *
+                <input type="text" formControlName="catchPhrase" [attr.aria-invalid]="isControlInvalid('catchPhrase')"
+                    [class.border-rose-400]="isControlInvalid('catchPhrase')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('catchPhrase')) {
+                <span class="text-xs text-rose-600">{{ getControlError('catchPhrase') }}</span>
+                }
+            </label>
+
+            <label class="grid gap-1 text-sm text-slate-700 md:col-span-2">
+                Business Scope (bs) *
+                <input type="text" formControlName="bs" [attr.aria-invalid]="isControlInvalid('bs')"
+                    [class.border-rose-400]="isControlInvalid('bs')"
+                    class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200" />
+                @if (isControlInvalid('bs')) {
+                <span class="text-xs text-rose-600">{{ getControlError('bs') }}</span>
+                }
+            </label>
+        </div>
+    </section>
+
+    <div class="mt-2 flex justify-end border-t border-slate-200 pt-3">
+        <button type="submit" [disabled]="form.invalid || isSubmitting()"
+            class="inline-flex items-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-50">
+            @if (isSubmitting()) {
+            <i class="fa-solid fa-spinner fa-spin mr-2" aria-hidden="true"></i>
+            <span>Saving...</span>
+            } @else {
+            <span>Save User</span>
+            }
+        </button>
+    </div>
+
+    @if (submitSuccessMessage(); as message) {
+    <p class="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">
+        <i class="fa-solid fa-circle-check mr-2" aria-hidden="true"></i>
+        {{ message }}
+    </p>
+    }
+</form>

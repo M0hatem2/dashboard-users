@@ -1,0 +1,25 @@
+.user-details {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    max-width: 34rem;
+    padding: 1rem;
+}
+
+.user-details h2 {
+    margin-top: 0;
+}
+
+.user-details dl {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.user-details dt {
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.user-details dd {
+    margin: 0.2rem 0 0;
+}

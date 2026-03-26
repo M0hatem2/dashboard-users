@@ -1,0 +1,35 @@
+.user-form {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    display: grid;
+    gap: 1rem;
+    max-width: 34rem;
+    padding: 1rem;
+}
+
+.user-form label {
+    color: #334155;
+    display: grid;
+    gap: 0.45rem;
+}
+
+.user-form input,
+.user-form select {
+    border: 1px solid #cbd5e1;
+    border-radius: 0.4rem;
+    font: inherit;
+    padding: 0.55rem 0.65rem;
+}
+
+.user-form button {
+    background: #0f766e;
+    border: 0;
+    border-radius: 0.4rem;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+    justify-self: start;
+    padding: 0.6rem 0.9rem;
+}

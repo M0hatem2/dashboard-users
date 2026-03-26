@@ -1,0 +1,83 @@
+<section class="space-y-4">
+    <a routerLink="/users"
+        class="inline-flex items-center text-sm font-medium text-slate-700 transition hover:text-slate-900">
+        <i class="fa-solid fa-arrow-left mr-2" aria-hidden="true"></i>
+        Back to users
+    </a>
+
+    @if (isLoading()) {
+    <p class="rounded-lg border border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-700">
+        <i class="fa-solid fa-spinner fa-spin mr-2" aria-hidden="true"></i>
+        Loading user details...
+    </p>
+    }
+
+    @if (loadError(); as errorMessage) {
+    <p class="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700">
+        <i class="fa-solid fa-circle-exclamation mr-2" aria-hidden="true"></i>
+        {{ errorMessage }}
+    </p>
+    }
+
+    @if (user(); as userData) {
+    <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <header class="border-b border-slate-200 bg-slate-50/80 px-5 py-4">
+            <h2 class="text-lg font-semibold text-slate-900">
+                <i class="fa-solid fa-id-card mr-2" aria-hidden="true"></i>
+                {{ userData.name }}
+            </h2>
+            <p class="mt-1 text-sm text-slate-500">Username: {{ userData.username }}</p>
+        </header>
+
+        <div class="grid gap-4 p-5 md:grid-cols-2">
+            <section class="space-y-2 rounded-xl border border-slate-200 p-4">
+                <h3 class="text-sm font-semibold text-slate-700">
+                    <i class="fa-solid fa-user mr-2" aria-hidden="true"></i>
+                    Basic Info
+                </h3>
+                <p class="text-sm text-slate-600"><span class="font-medium">ID:</span> {{ userData.id }}</p>
+                <p class="text-sm text-slate-600">
+                    <span class="font-medium">Email:</span>
+                    <a class="text-sky-700 hover:underline" [attr.href]="buildMailto(userData.email)">{{ userData.email
+                        }}</a>
+                </p>
+                <p class="text-sm text-slate-600">
+                    <span class="font-medium">Phone:</span>
+                    <a class="text-emerald-700 hover:underline" [attr.href]="buildTel(userData.phone)">{{ userData.phone
+                        }}</a>
+                </p>
+                <p class="text-sm text-slate-600">
+                    <span class="font-medium">Website:</span>
+                    <a class="text-indigo-700 hover:underline" [href]="'https://' + userData.website" target="_blank"
+                        rel="noopener">
+                        {{ userData.website }}
+                    </a>
+                </p>
+            </section>
+
+            <section class="space-y-2 rounded-xl border border-slate-200 p-4">
+                <h3 class="text-sm font-semibold text-slate-700">
+                    <i class="fa-solid fa-location-dot mr-2" aria-hidden="true"></i>
+                    Address
+                </h3>
+                <p class="text-sm text-slate-600">{{ userData.address.street }}, {{ userData.address.suite }}</p>
+                <p class="text-sm text-slate-600">{{ userData.address.city }}, {{ userData.address.zipcode }}</p>
+                <p class="text-sm text-slate-600">
+                    <span class="font-medium">Geo:</span>
+                    lat {{ userData.address.geo.lat }}, lng {{ userData.address.geo.lng }}
+                </p>
+            </section>
+
+            <section class="space-y-2 rounded-xl border border-slate-200 p-4 md:col-span-2">
+                <h3 class="text-sm font-semibold text-slate-700">
+                    <i class="fa-solid fa-building mr-2" aria-hidden="true"></i>
+                    Company
+                </h3>
+                <p class="text-sm text-slate-700 font-medium">{{ userData.company.name }}</p>
+                <p class="text-sm text-slate-600">{{ userData.company.catchPhrase }}</p>
+                <p class="text-sm text-slate-500">{{ userData.company.bs }}</p>
+            </section>
+        </div>
+    </article>
+    }
+</section>

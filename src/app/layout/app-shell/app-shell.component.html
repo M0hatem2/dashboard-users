@@ -1,0 +1,16 @@
+<div class="relative min-h-screen bg-slate-50 lg:grid lg:grid-cols-[15rem_1fr]">
+    <button
+        class="pointer-events-none fixed inset-0 z-20 border-0 bg-slate-900/45 opacity-0 transition-opacity duration-200 lg:hidden"
+        type="button" [class.opacity-100]="isSidebarOpen()" [class.pointer-events-auto]="isSidebarOpen()"
+        (click)="closeSidebar()" aria-label="Close sidebar"></button>
+
+    <app-sidebar [isOpen]="isSidebarOpen()" (closeRequested)="closeSidebar()" />
+
+    <div class="grid min-w-0 grid-rows-[auto_1fr]">
+        <app-topbar (menuToggle)="toggleSidebar()" />
+
+        <main class="min-w-0 p-4 sm:p-5">
+            <router-outlet />
+        </main>
+    </div>
+</div>
