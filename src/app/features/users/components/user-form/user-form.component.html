@@ -3,7 +3,7 @@
 
     <section class="rounded-xl border border-slate-200 p-3">
         <h4 class="mb-3 text-sm font-semibold text-slate-700">Basic Information</h4>
-        <div class="grid gap-3 md:grid-cols-2">
+        <div class="grid items-start gap-3 md:grid-cols-2">
             <label class="grid gap-1 text-sm text-slate-700">
                 Name *
                 <input type="text" formControlName="name" [attr.aria-invalid]="isControlInvalid('name')"
@@ -58,7 +58,7 @@
 
     <section class="rounded-xl border border-slate-200 p-3">
         <h4 class="mb-3 text-sm font-semibold text-slate-700">Address</h4>
-        <div class="grid gap-3 md:grid-cols-2">
+        <div class="grid items-start gap-3 md:grid-cols-2">
             <label class="grid gap-1 text-sm text-slate-700">
                 Street *
                 <input type="text" formControlName="street" [attr.aria-invalid]="isControlInvalid('street')"
@@ -103,7 +103,7 @@
 
     <section class="rounded-xl border border-slate-200 p-3">
         <h4 class="mb-3 text-sm font-semibold text-slate-700">Geo</h4>
-        <div class="grid gap-3 md:grid-cols-2">
+        <div class="grid items-start gap-3 md:grid-cols-2">
             <label class="grid gap-1 text-sm text-slate-700">
                 Latitude *
                 <input type="text" formControlName="lat" [attr.aria-invalid]="isControlInvalid('lat')"
@@ -128,7 +128,7 @@
 
     <section class="rounded-xl border border-slate-200 p-3">
         <h4 class="mb-3 text-sm font-semibold text-slate-700">Company</h4>
-        <div class="grid gap-3 md:grid-cols-2">
+        <div class="grid items-start gap-3 md:grid-cols-2">
             <label class="grid gap-1 text-sm text-slate-700 md:col-span-2">
                 Company Name *
                 <input type="text" formControlName="companyName" [attr.aria-invalid]="isControlInvalid('companyName')"

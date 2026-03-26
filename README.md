@@ -1,59 +1,106 @@
-# DashbordUsers
+# 🚀 Dashboard Users
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.3.
+A professional Angular application built with a scalable modular architecture for management-focused workflows.  
+The project combines API-driven data, reusable components, and a modern responsive interface powered by Tailwind CSS and Font Awesome.
 
-## Development server
+## 🧭 Project Description
 
-To start a local development server, run:
+Dashboard Users is designed as a production-ready frontend foundation for admin dashboards and operations tools. It emphasizes clean architecture (`core`, `shared`, `features`), maintainable code, and extensibility for modules such as user management, meeting scheduling, and contact requests.
 
-```bash
-ng serve
+## ✨ Features
+
+- ✅ Modular Angular architecture with clear separation of concerns
+- ✅ User management workflows (list, details, create)
+- ✅ API integration with service and interceptor layers
+- ✅ Responsive modern UI with Tailwind CSS utilities
+- ✅ Rich iconography with Font Awesome
+- ✅ Reusable shared components and typed models
+- ✅ Extensible structure for meeting scheduling and contact request modules
+- ✅ SSR-ready setup for better performance and scalability
+
+## 🛠️ Tech Stack
+
+- Angular (latest)
+- TypeScript
+- RxJS
+- Tailwind CSS
+- Font Awesome
+- SCSS
+- Node.js + npm
+
+## 🧱 Project Structure
+
+```text
+src/
+  app/
+    core/          # Global providers, interceptors, guards, base services
+    shared/        # Shared UI components, utilities, and models
+    features/      # Feature modules/domains (users, meetings, requests, ...)
+    layout/        # Application shell (sidebar, topbar, main layout)
+  assets/
+    environment/   # Environment-specific configuration files
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Folder Responsibilities
 
-## Code scaffolding
+- `core`: App-wide singleton logic and cross-cutting concerns
+- `shared`: Reusable building blocks used by multiple features
+- `features`: Business capabilities grouped by domain
+- `layout`: Structural UI wrappers and navigation components
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## ⚙️ Setup Instructions
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+### 1. Clone the repository
 
 ```bash
-ng build
+git clone https://github.com/M0hatem2/dashboard-users
+cd dashbord_users
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### 2. Install dependencies
 
 ```bash
-ng test
+npm install
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### 3. Run the development server
 
 ```bash
-ng e2e
+npm start
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Open in browser:
 
-## Additional Resources
+```text
+http://localhost:4200
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 🏗️ Build Instructions
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Optional (SSR run after build):
+
+```bash
+npm run serve:ssr:dashbord_users
+```
+ 
+
+## 🔮 Future Improvements
+
+- Role-based access control (RBAC)
+- Advanced filtering, sorting, and server-side pagination
+- Real-time updates and notifications
+- Audit logs and activity timeline
+- Unit + E2E testing coverage expansion
+- CI/CD automation and quality gates
+
+## 👨‍💻 Author
+
+- **Mohamed Hatem Ahmed**
+- GitHub: [M0hatem2](https://github.com/M0hatem2)
+ 
